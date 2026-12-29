@@ -1,0 +1,22 @@
+/*USE collegeDB;
+-- /*select * from students;*/
+-- /*SET SQL_SAFE_UPDATES=0;
+-- UPDATE students
+-- SET Marks=99
+--  WHERE student_id=501;*/
+-- --  select * from students;
+-- -- DELETE FROM students
+-- --  WHERE student_id=505;
+-- select * from students;
+--  
+-- ALTER TABLE students
+-- ADD email VARCHAR(100);
+-- alter table students
+-- modify name varchar(100);
+-- desc students;
+
+
+
+
+
+

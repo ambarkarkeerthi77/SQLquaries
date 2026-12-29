@@ -1,0 +1,12 @@
+--  CREATE DATABASE uniqueDB;
+-- USE uniqueDB;
+-- CREATE TABLE student(
+-- student_id INT,
+-- name VARCHAR(50),
+-- email VARCHAR(100) unique
+-- );
+ -- INSERT INTO student 
+-- VALUES(101,'Rahul', 'rahul@gmail.com');
+-- INSERT INTO student
+--  VALUES(102,'Githa', 'keerthi@gmail.com');
+ select * from student;
